@@ -752,6 +752,54 @@
       margin-top: 0.5rem;
     }
 
+    /* Four 2026 milestones: one shareable row on desktop, graceful responsive fallbacks. */
+    .milestones-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+      align-items: stretch;
+    }
+
+    .milestones-grid .project-card {
+      min-width: 0;
+      padding: 1.35rem 1.2rem;
+    }
+
+    .milestones-grid .project-status {
+      align-self: flex-start;
+      max-width: 100%;
+      white-space: normal;
+      line-height: 1.45;
+    }
+
+    .milestones-grid .project-name {
+      font-size: clamp(1.05rem, 1.25vw, 1.25rem);
+      line-height: 1.35;
+    }
+
+    .milestones-grid .project-blurb {
+      font-size: 0.88rem;
+      line-height: 1.65;
+    }
+
+    .milestones-grid .project-stack {
+      gap: 0.35rem;
+    }
+
+    .milestones-grid .stack-tag {
+      font-size: 0.68rem;
+      padding: 0.3rem 0.5rem;
+    }
+
+    @media (max-width: 1100px) {
+      .milestones-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 600px) {
+      .milestones-grid { grid-template-columns: 1fr; }
+      .milestones-grid .project-card { padding: 1.5rem; }
+      .milestones-grid .project-name { font-size: 1.2rem; }
+    }
+
     /* ── FIX: flex column so stack tags always align at the same vertical position ── */
     .project-card {
       background: white;
@@ -1523,33 +1571,32 @@
       </div>
     </div>
   </div>
-      <div class="projects-grid">
+      <div class="projects-grid milestones-grid">
+        <article class="project-card reveal">
+          <span class="project-status status-live">First virtual conference talk · May 2026</span>
+          <h3 class="project-name">Women in Tech Global Conference</h3>
+          <p class="project-blurb">Delivered my first conference talk virtually: “Model Context Protocol for Humans: Applying AI System Design to Team Leadership.” I shared how leaders can provide the context, tools, and guidance that help teams become more autonomous.</p>
+          <div class="project-stack"><span class="stack-tag">Virtual Conference</span><span class="stack-tag">AI System Design</span><span class="stack-tag">Leadership</span></div>
+          <a href="https://www.youtube.com/watch?v=35vnqvSIV3A" target="_blank" rel="noopener noreferrer" class="project-link">Watch the talk <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </article>
         <article class="project-card reveal">
           <span class="project-status status-live">Certified · 2026</span>
-          <h3 class="project-name">InfoQ Certified Software Architect in Emerging Technologies</h3>
-          <p class="project-blurb">Completed the QCon Certified Architect Program, strengthening my practice across software architecture and emerging technologies.</p>
-          <div class="project-stack"><span class="stack-tag">Software Architecture</span><span class="stack-tag">QCon</span><span class="stack-tag">Emerging Technologies</span></div>
+          <h3 class="project-name">InfoQ Certified Software Architect</h3>
+          <p class="project-blurb">Completed the QCon Certified Architect Program and earned the InfoQ Certified Software Architect in Emerging Technologies credential, deepening my practice across architecture and emerging technologies.</p>
+          <div class="project-stack"><span class="stack-tag">Software Architecture</span><span class="stack-tag">QCon</span><span class="stack-tag">Emerging Tech</span></div>
         </article>
         <article class="project-card reveal">
           <span class="project-status status-live">First InfoQ article · 2026</span>
           <h3 class="project-name">AI-Assisted Discovery of Legacy Systems</h3>
-          <p class="project-blurb">My first InfoQ technical architecture article grew from my capstone project: using AI-assisted discovery to recover business context and system dependencies in Apache OFBiz, helping teams reason about incremental legacy modernization.</p>
-          <div class="project-stack"><span class="stack-tag">Apache OFBiz</span><span class="stack-tag">AI-Assisted Discovery</span><span class="stack-tag">Modernization</span></div>
+          <p class="project-blurb">My first InfoQ technical architecture article grew from my certification capstone. It explores using AI to recover business context, map dependencies, and support incremental modernization, with Apache OFBiz as the case study.</p>
+          <div class="project-stack"><span class="stack-tag">Apache OFBiz</span><span class="stack-tag">AI Discovery</span><span class="stack-tag">Modernization</span></div>
           <a href="https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/" target="_blank" rel="noopener noreferrer" class="project-link">Read the article <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </article>
         <article class="project-card reveal">
           <span class="project-status status-wip">Recorded · Episode upcoming</span>
-          <h3 class="project-name">First InfoQ Year-End Podcast</h3>
-          <p class="project-blurb">Joined host Daniel Bryant and fellow InfoQ editors for a year-end conversation on AI, agentic engineering, the evolving role of software architects, data, cloud, platform engineering, and the future of engineering teams. The episode is expected in January 2027.</p>
+          <h3 class="project-name">InfoQ Year-End Podcast 2026</h3>
+          <p class="project-blurb">Recorded my first InfoQ Year-End Podcast with Daniel Bryant and fellow editors, discussing AI, agentic engineering, architecture, data, cloud, platform engineering, and the future of engineering teams. Expected in January 2027.</p>
           <div class="project-stack"><span class="stack-tag">InfoQ</span><span class="stack-tag">Podcast</span><span class="stack-tag">2026 Review</span></div>
-        </article>
-        </article>
-        <article class="project-card reveal">
-          <span class="project-status status-live">First virtual conference talk · 2026</span>
-          <h3 class="project-name">Women in Tech Global Conference</h3>
-          <p class="project-blurb">Delivered my first conference talk virtually, May 12–15, 2026: “Model Context Protocol for Humans: Applying AI System Design to Team Leadership.” The talk explored how leaders can provide the context, tools, and guidance that help teams become more autonomous.</p>
-          <div class="project-stack"><span class="stack-tag">Virtual Conference</span><span class="stack-tag">AI System Design</span><span class="stack-tag">Engineering Leadership</span></div>
-          <a href="https://www.youtube.com/watch?v=35vnqvSIV3A" target="_blank" rel="noopener noreferrer" class="project-link">Watch the talk <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6h8M6 2l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </article>
       </div>
     </div>
