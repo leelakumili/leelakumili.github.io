@@ -1,84 +1,50 @@
 # Leela Kumili
 
-**Engineering Lead → Engineering Manager** · Distributed Systems · AI in Production · Platform Engineering.
+**Engineering Lead at Starbucks Technology** · Distributed Systems · Platform Engineering · AI in Production.
 
-I build the systems that power scale - and the teams that keep them running.
+I build and help lead the systems and teams behind reliable, large-scale software.
 
-Lead Engineer at **Starbucks** (Rewards Platform) · AI Champion · [InfoQ Editor](https://www.infoq.com/profile/Leela-Kumili/#news) · Conference Speaker · Creator of **[The Engineer's Path](https://www.linkedin.com/newsletters/the-engineer-s-path-7166581395236294656/)** newsletter
+AI Champion at Starbucks Technology · InfoQ Architecture & Design Editor · InfoQ Certified Software Architect in Emerging Technologies · Conference Speaker · Creator of [The Engineer's Path](https://www.linkedin.com/newsletters/the-engineer-s-path-7166581395236294656/).
 
----
-
-## Find Me
-
-[LinkedIn](https://www.linkedin.com/in/leelakumili/) · [Medium](https://medium.com/@leela.kumili) · [Twitter / X](https://twitter.com/KumiliLeela) · [InfoQ](https://www.infoq.com/profile/Leela-Kumili/#news)
-
----
-## 📬 The Engineer's Path - Newsletter
-
-Weekly writing for engineers navigating the gap between senior IC and engineering manager.
-Technical depth. Leadership honesty. No fluff.
-
-**Topics:** Distributed Systems · AI in Production · Platform Engineering · Engineering Leadership · Career Growth
-
-→ **[Subscribe on LinkedIn](https://www.linkedin.com/newsletters/the-engineer-s-path-7166581395236294656/)**
-
-*Also cross-posted to [Medium](https://medium.com/@leela.kumili) and [Twitter](https://twitter.com/KumiliLeela). InfoQ articles syndicated via [@KumiliLeela](https://twitter.com/KumiliLeela).*
+[LinkedIn](https://www.linkedin.com/in/leelakumili/) · [InfoQ](https://www.infoq.com/profile/Leela-Kumili/#news) · [YouTube](https://www.youtube.com/@leela.kumili) · [Medium](https://medium.com/@leela.kumili) · [Twitter / X](https://twitter.com/KumiliLeela)
 
 ---
 
-## AI Projects
+## 2026 at a glance
 
-Things I'm building and shipping - experiments, tools, and prototypes at the intersection of AI and engineering practice. Built in public. Learning in public.
----
+- **100+** InfoQ Architecture & Design news articles published in 2026
+- **500K+** InfoQ page views during 2026
+- **100+** InfoQ followers
+- **556** The Engineer's Path subscribers
+- **100+** mentorship minutes on ADPList
 
-### [Project Name]
-*One-line description of what it does*
+## 2026 milestones
 
-**Why I built it:** The problem it solves or the thing I wanted to understand better.
-
-**Stack:** e.g. Python · LangChain · OpenAI API · FastAPI · Docker
-
-**[GitHub →](https://github.com/leelakumili)**
-
----
-
-
-
----
-
-## Speaking
-
-### Upcoming
-What if leaders operated like well-designed AI systems - exposing the right context, tools, and guidance to make their teams autonomous rather than dependent? This talk maps Anthropic's Model Context Protocol architecture onto engineering leadership and makes the case for a fundamentally different operating model for engineering managers.
-=======
-**Women in Tech Global Conference 2026** *(Virtual — May 12–15, 2026)*<br>
-*"Model Context Protocol for Humans: Applying AI System Design to Team Leadership"*
-
-What if leaders operated like well-designed AI systems — exposing the right context, tools, and guidance to make their teams autonomous rather than dependent? This talk maps Anthropic's Model Context Protocol architecture onto engineering leadership and makes the case for a fundamentally different operating model for engineering managers.
-
----
+- Earned the **InfoQ Certified Software Architect in Emerging Technologies** credential through the QCon Certified Architect Program.
+- Published my first InfoQ technical architecture article, [AI-Assisted Discovery of Legacy Systems](https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/), based on my certification capstone.
+- Delivered my first conference talk at the **Women in Tech Global Conference 2026**: [Model Context Protocol for Humans](https://www.youtube.com/watch?v=35vnqvSIV3A).
+- Recorded my first **InfoQ Year-End Podcast**, discussing AI, agentic engineering, architecture, data, cloud, platform engineering, and the future of engineering teams. The episode is expected in January 2027.
 
 ## About
 
+I'm Leela Kumili, an Engineering Lead at Starbucks Technology. I work across distributed systems, platform engineering, and the practices that help engineering teams deliver reliably.
 
-I'm Leela Kumili - Engineering Lead at Starbucks, where I work on the Rewards Platform: the distributed, cloud-native system behind one of the most-used loyalty programs in the world.
+I care about building the people and environments around those systems. I make time for thoughtful 1:1s, mentor engineers at different career stages, and write about the shift from strong individual contribution to leading through others.
 
-Beyond building systems, I spend a lot of time thinking about how to build the people around them. I run informal 1:1s with my full team and peers, mentor engineers at various stages of their careers, and have spent years studying the real gap between being a strong technical lead and being a great engineering manager.
+I'm also an AI Champion at Starbucks and an InfoQ Architecture & Design Editor. Through InfoQ and The Engineer's Path, I explore production realities, architectural trade-offs, and the decisions that rarely make it into tutorials.
 
-I'm also an **AI Champion** at Starbucks, an **InfoQ Editor** covering distributed systems and architecture, and a conference speaker. My writing and talks focus on what actually happens in production - the incidents, the trade-offs, the decisions that don't show up in tutorials.
+## The Engineer's Path
 
-I'm working toward my first Engineering Manager role in 2026. Everything I build and write is part of that journey - in public, with honesty, earning the seat.
-=======
-I'm Leela Kumili — Engineering Lead at Starbucks, where I work on the Rewards Platform: the distributed, cloud-native system behind one of the most-used loyalty programs in the world.
+A weekly newsletter for engineers navigating technical growth, software architecture, AI in production, and engineering leadership.
 
-Beyond building systems, I spend a lot of time thinking about how to build the people around them. I run informal 1:1s with my full team and peers, mentor engineers at various stages of their careers, and have spent years studying the real gap between being a strong technical lead and being a great engineering manager.
+[Subscribe on LinkedIn](https://www.linkedin.com/newsletters/the-engineer-s-path-7166581395236294656/) · [Read on Medium](https://medium.com/@leela.kumili)
 
-I'm also an **AI Champion** at Starbucks, an **InfoQ Editor** covering distributed systems and architecture, and a conference speaker. My writing and talks focus on what actually happens in production — the incidents, the trade-offs, the decisions that don't show up in tutorials.
+## Projects and speaking
 
-I'm working toward my first Engineering Manager role in 2026. Everything I build and write is part of that journey — in public, with honesty, earning the seat.
-
-
-→ [LinkedIn](https://www.linkedin.com/in/leelakumili/) · [Medium](https://medium.com/@leela.kumili) · [Twitter](https://twitter.com/KumiliLeela) · [InfoQ](https://www.infoq.com/profile/Leela-Kumili/#news)
+- [YouTube channel](https://www.youtube.com/@leela.kumili)
+- [ADPList mentorship](https://adplist.org/mentors/leela-kumili)
+- [Women in Tech Global speaker profile](https://www.womentech.net/speaker/all/all/157798)
+- [Let's connect](https://calendly.com/leela-kumili/30min)
 
 ---
 
